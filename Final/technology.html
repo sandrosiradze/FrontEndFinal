@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore space launch technology - Launch vehicle, Spaceport, and Space capsule">
+    <title>Space Tourism - Technology</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow:wght@400&family=Bellefair&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./style/styles.css">
+    <link rel="stylesheet" href="./style/technology.css">
+</head>
+<body class="technology-page">
+    <div class="background-image"></div>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="index.html" class="logo" aria-label="Space Tourism Home">
+                <svg viewBox="0 0 48 48" class="logo-svg">
+                    <circle cx="24" cy="24" r="24" fill="white" />
+                    <path d="M24 0C24 0 24 24 0 24C23.5776 24.1714 24 48 24 48C24 48 24 24 48 24C24 24 24 0 24 0Z" fill="#0B0D17" />
+                </svg>
+            </a>
+
+            <div class="nav-line"></div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link"><span class="nav-number">00</span> HOME</a></li>
+                <li><a href="destination.html" class="nav-link"><span class="nav-number">01</span> DESTINATION</a></li>
+                <li><a href="crew.html" class="nav-link"><span class="nav-number">02</span> CREW</a></li>
+                <li><a href="technology.html" class="nav-link active" aria-current="page"><span class="nav-number">03</span> TECHNOLOGY</a></li>
+                <li><a href="contact.html" class="nav-link"><span class="nav-number">04</span> CONTACT</a></li>
+            </ul>
+
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <div class="container">
+            <h1 class="page-title">
+                <span class="page-number">03</span>
+                SPACE LAUNCH 101
+            </h1>
+
+            <div id="loading" class="loading">
+                <p>Loading technology data...</p>
+            </div>
+
+            <div id="error" class="error-message hidden">
+                <p>Failed to load technology data. Please try again.</p>
+            </div>
+
+            <div id="technologyContent" class="technology-grid hidden">
+                <div class="technology-left">
+                    <nav class="technology-pagination" id="technologyPagination" aria-label="Technology navigation">
+                    </nav>
+
+                    <div class="technology-info">
+                        <p class="technology-label">THE TERMINOLOGY…</p>
+                        <h2 id="technologyName" class="technology-name"></h2>
+                        <p id="technologyDescription" class="technology-description"></p>
+                    </div>
+                </div>
+
+                <div class="technology-image-container">
+                    <img id="technologyImage" src="" alt="" class="technology-image">
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <script src="js/api.js"></script>
+    <script src="js/technology.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

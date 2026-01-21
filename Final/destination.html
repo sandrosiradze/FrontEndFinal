@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Choose your space destination - Moon, Mars, Europa, or Titan">
+    <title>Space Tourism - Destinations</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow:wght@400&family=Bellefair&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./style/styles.css">
+    <link rel="stylesheet" href="./style/destination.css">
+</head>
+<body class="destination-page">
+    <div class="background-image"></div>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="index.html" class="logo" aria-label="Space Tourism Home">
+                <svg viewBox="0 0 48 48" class="logo-svg">
+                    <circle cx="24" cy="24" r="24" fill="white" />
+                    <path d="M24 0C24 0 24 24 0 24C23.5776 24.1714 24 48 24 48C24 48 24 24 48 24C24 24 24 0 24 0Z" fill="#0B0D17" />
+                </svg>
+            </a>
+
+            <div class="nav-line"></div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link"><span class="nav-number">00</span> HOME</a></li>
+                <li><a href="destination.html" class="nav-link active" aria-current="page"><span class="nav-number">01</span> DESTINATION</a></li>
+                <li><a href="crew.html" class="nav-link"><span class="nav-number">02</span> CREW</a></li>
+                <li><a href="technology.html" class="nav-link"><span class="nav-number">03</span> TECHNOLOGY</a></li>
+                <li><a href="contact.html" class="nav-link"><span class="nav-number">04</span> CONTACT</a></li>
+            </ul>
+
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <div class="container">
+            <h1 class="page-title">
+                <span class="page-number">01</span>
+                PICK YOUR DESTINATION
+            </h1>
+
+            <div id="loading" class="loading">
+                <p>Loading destinations...</p>
+            </div>
+
+            <div id="error" class="error-message hidden">
+                <p>Failed to load destinations. Please try again.</p>
+            </div>
+
+            <div id="destinationContent" class="destination-grid hidden">
+                <div class="planet-container">
+                    <img id="planetImage" src="" alt="" class="planet-image">
+                </div>
+
+                <div class="destination-info">
+                    <nav class="destination-tabs" role="tablist" id="destinationTabs">
+                    </nav>
+
+                    <h2 id="planetName" class="planet-name"></h2>
+
+                    <p id="planetDescription" class="planet-description"></p>
+
+                    <hr class="divider">
+
+                    <div class="planet-stats">
+                        <div class="stat">
+                            <p class="stat-label">AVG. DISTANCE</p>
+                            <p id="planetDistance" class="stat-value"></p>
+                        </div>
+                        <div class="stat">
+                            <p class="stat-label">EST. TRAVEL TIME</p>
+                            <p id="planetTravel" class="stat-value"></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/api.js"></script>
+    <script src="js/destination.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

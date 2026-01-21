@@ -1,0 +1,19 @@
+
+
+.background-image {
+    background-image: url('../assets/home/Mobile-Home.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+
+
+@media (min-width: 1024px) {
+    .background-image {
+    background-image: url('../assets/home/Desktop-Home.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    }
+}

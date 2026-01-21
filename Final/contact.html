@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact us to book your space journey">
+    <title>Space Tourism - Contact</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700&family=Barlow:wght@400&family=Bellefair&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="./style/styles.css">
+    <link rel="stylesheet" href="./style/contact.css">
+</head>
+<body class="contact-page">
+    <div class="background-image"></div>
+
+    <header class="main-header">
+        <nav class="main-nav">
+            <a href="index.html" class="logo" aria-label="Space Tourism Home">
+                <svg viewBox="0 0 48 48" class="logo-svg">
+                    <circle cx="24" cy="24" r="24" fill="white" />
+                    <path d="M24 0C24 0 24 24 0 24C23.5776 24.1714 24 48 24 48C24 48 24 24 48 24C24 24 24 0 24 0Z" fill="#0B0D17" />
+                </svg>
+            </a>
+
+            <div class="nav-line"></div>
+
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link"><span class="nav-number">00</span> HOME</a></li>
+                <li><a href="destination.html" class="nav-link"><span class="nav-number">01</span> DESTINATION</a></li>
+                <li><a href="crew.html" class="nav-link"><span class="nav-number">02</span> CREW</a></li>
+                <li><a href="technology.html" class="nav-link"><span class="nav-number">03</span> TECHNOLOGY</a></li>
+                <li><a href="contact.html" class="nav-link active" aria-current="page"><span class="nav-number">04</span> CONTACT</a></li>
+            </ul>
+
+            <button class="mobile-menu-toggle" aria-label="Toggle navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <div class="container">
+            <h1 class="page-title">
+                <span class="page-number">04</span>
+                CONTACT US
+            </h1>
+
+            <div class="contact-grid">
+                <div class="contact-form-section">
+                    <div class="form-container">
+                        <h2 class="form-title">Book Your Journey</h2>
+                        <p class="form-subtitle">
+                            Fill out the form below and our space travel consultants will contact you within 24 hours.
+                        </p>
+
+                        <div id="successMessage" class="success-message hidden">
+                            <p>✓ Thank you! Your message has been saved successfully.</p>
+                        </div>
+
+                        <form id="contactForm" novalidate>
+                            <div class="form-group">
+                                <label for="name" class="form-label">FULL NAME *</label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    name="name" 
+                                    class="form-input"
+                                    placeholder="John Doe"
+                                    required
+                                    aria-required="true"
+                                >
+                                <span id="nameError" class="error-text"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">EMAIL ADDRESS *</label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    name="email" 
+                                    class="form-input"
+                                    placeholder="john@example.com"
+                                    required
+                                    aria-required="true"
+                                >
+                                <span id="emailError" class="error-text"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="phone" class="form-label">PHONE NUMBER *</label>
+                                <input 
+                                    type="tel" 
+                                    id="phone" 
+                                    name="phone" 
+                                    class="form-input"
+                                    placeholder="+1-234-567-8900"
+                                    required
+                                    aria-required="true"
+                                >
+                                <span id="phoneError" class="error-text"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="destination" class="form-label">PREFERRED DESTINATION</label>
+                                <select id="destination" name="destination" class="form-input">
+                                    <option value="Moon">Moon</option>
+                                    <option value="Mars">Mars</option>
+                                    <option value="Europa">Europa</option>
+                                    <option value="Titan">Titan</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">MESSAGE *</label>
+                                <textarea 
+                                    id="message" 
+                                    name="message" 
+                                    class="form-input form-textarea"
+                                    rows="5"
+                                    placeholder="Tell us about your space travel dreams..."
+                                    required
+                                    aria-required="true"
+                                ></textarea>
+                                <span id="messageError" class="error-text"></span>
+                            </div>
+
+                            <button type="submit" class="btn-submit">
+                                SEND MESSAGE
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="saved-contacts-section">
+                    <div id="savedContactsContainer" class="hidden">
+                        <div class="saved-contacts-header">
+                            <h3 class="saved-contacts-title">
+                                Saved Contacts (<span id="contactCount">0</span>)
+                            </h3>
+                            <button id="clearContactsBtn" class="btn-clear">
+                                Clear All
+                            </button>
+                        </div>
+                        <div id="contactsList" class="contacts-list">
+                        </div>
+                        <p class="contacts-note">
+                            Showing last 5 contacts • Data stored in browser localStorage
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/validation.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/contact.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
